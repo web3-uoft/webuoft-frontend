@@ -98,6 +98,13 @@ export const EVENTS_DATA = [
         tags: [99, 1, 4], 
         date: new Date('January 25, 2026'), // placeholder date
     },
+    {
+        image: "assets/event_pics/ai_governance.png", 
+        link: "https://me-l.co/k0a5hdit", 
+        name: "AI Governance: W3B Cafe Chat",
+        tags: [1, 2, 5], 
+        date: new Date('November 12, 2026'),
+    }, 
     // {
     //     image: "assets/event_pics/placeholder.jpg", 
     //     link: null,
