@@ -1,4 +1,4 @@
-import alirezaRohaniImage from './Alireza_Rohani.JPG';
+import alirezaRohaniImage from './Alireza_Rohani.jpg';
 import diyaPatelImage from './Diya Patel.jpg';
 import nicoleLamImage from './Nicole_Lam.jpg';
 import nikhilaMukkavalliImage from './Nikhila_Mukkavalli.jpeg';
