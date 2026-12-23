@@ -75,6 +75,14 @@ export const EVENTS_DATA = [
         tags: [99,1,4], 
         date: new Date('October 24, 2024'),
     },
+    // events for 2026
+    {
+        image: "assets/event_pics/Badminton2.jpg", 
+        link: "https://www.instagram.com/reel/Dd4GNKoMPVM/?mdxt=MXkwZ2Nwdjg3eGM0bQ==", 
+        name: "Play with W3B",
+        tags: [3,4], 
+        date: new Date('October 9, 2026'), 
+    },
     // events for 2025
     {
         image: "assets/event_pics/Badminton1.png", 
@@ -84,24 +92,31 @@ export const EVENTS_DATA = [
         date: new Date('September 6, 2025'), 
     },
     {
-        image: "assets/event_pics/placeholder.jpg", 
-        link: "https://docs.google.com/forms/d/e/1FAIpQLSc5DftQkqhHJ0wlJKFSGWzrl4CcEwIXYTAvK-on1Mkmf4Aheg/viewform", 
-        name: "Da Vinci Hackathon",
+        image: "assets/event_pics/davinci_comp2024.jpg", 
+        link: "https://few-snapdragon-595.notion.site/The-DaVinci-Competition-287ebe40d96881f6adc9f065ad016cab?pvs=74", 
+        name: "Davinci Competition 2026",
         tags: [99, 1, 4], 
-        date: new Date('October 15, 2025'), // placeholder date
+        date: new Date('January 25, 2026'), // placeholder date
     },
     {
-        image: "assets/event_pics/placeholder.jpg", 
-        link: null,
-        name: "On-Chain Voting Demo",
-        tags: [2],
-        date: new Date('November 10, 2025'), // placeholder date
-    },
-    {
-        image: "assets/event_pics/placeholder.jpg", 
-        link: null, 
-        name: "Solidity 101 Workshop",
-        tags: [2],
-        date: new Date('December 20, 2025'), // placeholder date
-    },
+        image: "assets/event_pics/ai_governance.png", 
+        link: "https://me-l.co/k0a5hdit", 
+        name: "AI Governance: W3B Cafe Chat",
+        tags: [1, 2, 5], 
+        date: new Date('November 12, 2026'),
+    }, 
+    // {
+    //     image: "assets/event_pics/placeholder.jpg", 
+    //     link: null,
+    //     name: "On-Chain Voting Demo",
+    //     tags: [2],
+    //     date: new Date('November 10, 2025'), // placeholder date
+    // },
+    // {
+    //     image: "assets/event_pics/placeholder.jpg", 
+    //     link: null, 
+    //     name: "Solidity 101 Workshop",
+    //     tags: [2],
+    //     date: new Date('December 20, 2025'), // placeholder date
+    // },
 ]
