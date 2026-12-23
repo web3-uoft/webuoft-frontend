@@ -85,7 +85,7 @@ export const EVENTS_DATA = [
         date: new Date('November 12, 2026'),
     }, 
     {
-        image: "assets/event_pics/davinci_comp2027.jpg", 
+        image: "assets/event_pics/davinci_comp2027.png", 
         link: "https://www.davincicompetition.ca/",
         name: "Davinci Competition 2027",
         tags: [99, 1, 4],
